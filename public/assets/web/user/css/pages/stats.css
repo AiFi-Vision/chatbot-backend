@@ -1,0 +1,6 @@
+.pg-stats-chart-messages,
+.pg-stats-chart-sessions,
+.pg-stats-chart-countries
+{
+    height: 350px;
+}
